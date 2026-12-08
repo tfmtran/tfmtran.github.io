@@ -7,11 +7,10 @@ first_name: Tiffany
 middle_name: M.
 last_name: Tran
 contact_note: >
-  Let's get coffee!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   An academic portfolio of my research, writing, and teaching projects.
 footer_text: >
-  © 2026 Tiffany Minh Tran. All rights reserved.
+  All rights reserved.
 keywords: urbanization, international development, global environmental change, urban informality, poverty, coastal land reclamation # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
