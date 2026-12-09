@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Doctoral Candidate in City and Regional Planning
+subtitle: 
 
 profile:
   align: right
