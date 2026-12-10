@@ -6,14 +6,14 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{v.$white-color};
+  --global-bg-color: #f2e2dc
   --global-code-bg-color: #{v.$code-bg-color-light};
-  --global-text-color: #{v.$black-color};
+  --global-text-color: #403b35;
   --global-text-color-light: #{v.$grey-color};
-  --global-theme-color: #7fcdbb;
-  --global-hover-color: #7fcdbb;
+  --global-theme-color: #d99d55;
+  --global-hover-color: #d99d55;
   --global-hover-text-color: #{v.$white-color};
-  --global-footer-bg-color: #{v.$grey-color-dark};
+  --global-footer-bg-color: #403b35;
   --global-footer-text-color: #{v.$grey-color-light};
   --global-footer-link-color: #{v.$white-color};
   --global-distill-app-color: #{v.$grey-color};
