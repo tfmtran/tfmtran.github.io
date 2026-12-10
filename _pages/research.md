@@ -18,4 +18,4 @@ calendar: false
 
 - Human Settlements Expert, Asian Development Bank, Indonesia (2020-2022)
 - Urban Development Specialist, The World Bank, Indonesia (2021-2022)
-- Rockefeller Foundation's 100 Resilient Cities Initiative, Ghana (2018)
+- Graduate Consultant, Rockefeller Foundation's 100 Resilient Cities Initiative, Ghana (2018)
