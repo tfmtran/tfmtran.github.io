@@ -283,7 +283,11 @@ ul.task-list input[type="checkbox"] {
   position: relative;
 }
 
-// Navigation menu links
+// Navigation menu
 .navbar .nav-link.active {
   font-weight: 700;
+}
+
+.navbar .navbar-brand {
+  font-weight: 700 !important;
 }
