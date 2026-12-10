@@ -10,7 +10,7 @@ calendar: false
 
 <strong style="color: var(--global-theme-color); font-weight: bold;">Research Fellow</strong>
 
-- Wharton Real Estate Department, UPenn (2023)
+- Wharton Real Estate Department, UPenn (2024)
 - Department of Sociology, UPenn (2024)
 - UN-Habitat, Vietnam (2018)
 
