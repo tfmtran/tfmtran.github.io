@@ -16,7 +16,7 @@ calendar: false
 
 - Contributor, [Indonesia Country Climate and Development Report](https://www.worldbank.org/en/country/indonesia/publication/indonesia-country-climate-and-development-report), The World Bank (2023)
 - Contributor, [The Power of Cities: Harnessing Low-carbon Urbanization for Climate Action](https://openknowledge.worldbank.org/entities/publication/5592aa89-c18f-4ae3-902a-968524c59894), The World Bank (2023)
-- Co-Author, [Improving Urban Resilience in Ghana](https://spia.princeton.edu/sites/default/files/content/urban%20informality%20ghana%20report_print_final%20March%2011.pdf), Princeton University (2019)
+- Co-Author, [Improving Urban Resilience in Ghana](https://spia.princeton.edu/sites/default/files/content/urban%20informality%20ghana%20report_print_final%20March%2011.pdf), Rockefeller Foundation's 100 Resilient Cities Initiative (2019)
 
 <strong style="color: var(--global-theme-color); font-weight: bold;">Chapters</strong>
 
