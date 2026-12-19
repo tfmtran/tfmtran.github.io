@@ -4,9 +4,14 @@ permalink: /teaching/
 title: Teaching
 description: 
 nav: true
-nav_order: 6
+nav_order: 3
 calendar: false
 ---
+
+Based on my formal training and practice in architecture and urban design; public policy and international development; and urban planning, I am prepared to teach courses on topics of
+- Urbanization and Development, including urban theory from the "Global South"
+- History and Theory of Urban Planning
+- Urban Research Methods, including quantitative and qualitative methodologies
 
 <strong style="color: var(--global-theme-color); font-weight: bold;">Instructor of Record</strong>
 
